@@ -12,5 +12,5 @@ def add(a, b):
 
 def divide(a, b):
     if b == 0:
-        return 0  # BUG (intentional demo): should raise ValueError instead
+        raise ValueError("Cannot divide by zero")
     return a / b
